@@ -1,6 +1,60 @@
-<!doctype html>
-<html lang="es">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tomas Quicaño — Photographer &amp; Filmmaker</title>
+<!DOCTYPE html>
+
+<html lang="es"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Tomás Quicaño — Fotógrafo y realizador audiovisual</title>
 <style>
-*{box-sizing:border-box}body{margin:0;background:#fff;color:#284a89;font-family:Helvetica,Arial,sans-serif}main{padding:24px 24px 48px;min-height:100svh}header{margin-bottom:32px}h1{font-size:clamp(28px,4.2vw,68px);font-weight:500;letter-spacing:-.065em;line-height:.95;margin:0}h1 strong{font-weight:800}header p strong{font-weight:750}header p{font-size:clamp(14px,1.5vw,22px);letter-spacing:-.035em;margin:8px 0 0}.photos{width:78%;max-width:1200px;display:grid;grid-template-columns:1fr 1fr;gap:8px;align-items:start}.photos img{display:block;width:100%;height:auto} @media(max-width:650px){main{padding:16px}header{margin-bottom:24px}.photos{width:100%;grid-template-columns:1fr;gap:8px}}
-</style></head><body><main><header><h1>TOMAS <strong>QUICAÑO</strong></h1><p>Photographer &amp; <strong>Filmmaker</strong></p></header><section class="photos" aria-label="Fotografías de portada"><img src="assets/playa.webp" alt="Sombrilla naranja frente al mar"><img src="assets/verano.webp" alt="Personas caminando junto a la playa"></section></main></body></html>
+*{box-sizing:border-box}
+:root{--blue:#284a89;--gutter:clamp(14px,2.1vw,36px);--section-gap:clamp(26px,2.6vw,46px);--text-gap:clamp(9px,0.8vw,14px)}
+body{margin:0;background:#fff;color:var(--blue);font-family:Arial,Helvetica,sans-serif}
+main{width:100%;max-width:2000px;margin:auto;padding:clamp(20px,4vw,76px)}
+header{margin-bottom:var(--text-gap)}h1{font-size:clamp(29px,3.8vw,68px);font-weight:700;letter-spacing:-.045em;line-height:1.02;margin:0}header p{font-size:clamp(15px,1.35vw,22px);margin:5px 0 0;line-height:1.25}
+img,video{display:block;width:100%;height:auto}figure{margin:0;min-width:0}h2{font-size:clamp(23px,2.1vw,38px);line-height:1.05;letter-spacing:-.035em;font-weight:500;margin:0 0 5px}h2 strong,.credits strong{font-weight:700}.credits{font-family:'Courier New',monospace;font-size:clamp(12px,1vw,16px);line-height:1.4;margin:0}
+.photos,.editorial,.concert,.motion-project{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:var(--gutter);row-gap:var(--text-gap);align-items:start}
+.editorial,.concert,.motion-project{margin-top:var(--section-gap)}
+.project-heading{grid-column:1/-1;min-width:0}
+/* Match natural image heights without cropping: 3:2 and 2:3. */
+.editorial{grid-template-columns:minmax(0,9fr) minmax(0,4fr)}
+.motion-project video{aspect-ratio:16/9;background:#171324;object-fit:contain}
+@media(max-width:650px){main{padding:20px}h1{font-size:clamp(26px,7vw,40px)}.photos,.editorial,.concert,.motion-project{grid-template-columns:minmax(0,1fr);gap:12px}.editorial,.concert,.motion-project{margin-top:28px}.editorial .right{width:72%;justify-self:center}}
+
+/* Composición editorial asimétrica, con créditos debajo de la foto horizontal. */
+.editorial{grid-template-columns:minmax(0,1.29fr) minmax(0,1fr);column-gap:clamp(18px,4.4vw,70px)}
+.editorial-left{min-width:0;padding-top:clamp(0px,.65vw,10px)}
+.editorial-left .project-heading{margin-top:var(--text-gap)}
+.polas{display:grid;grid-template-columns:minmax(0, .82fr) minmax(0,1fr);gap:var(--gutter);align-items:start;margin-top:var(--section-gap)}
+.polas-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--gutter);align-items:start}
+.polas-left{display:flex;flex-direction:column;gap:clamp(24px,8vw,120px);padding-top:clamp(10px,3vw,48px)}
+.polas-left h2{margin:0 0 0 8%}
+@media(max-width:650px){.editorial,.polas{grid-template-columns:minmax(0,1fr);gap:14px}.editorial .right{width:100%;justify-self:stretch}.editorial-left{padding:0}.polas-left{padding:0;gap:12px}.polas-left h2{margin:0}.polas-pair{gap:12px}}
+
+.live-section,.serie,.supermercado{margin-top:var(--section-gap);display:grid;gap:var(--text-gap)}
+.live-section .credits,.serie .credits,.supermercado .credits{max-width:90ch}
+.live-photos,.live-videos,.serie-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(7px,1vw,16px)}
+.live-videos video,.serie-grid video{aspect-ratio:16/9;object-fit:contain;background:#171324}
+.supermercado-layout{display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);column-gap:clamp(18px,4vw,70px);row-gap:clamp(18px,2vw,30px);align-items:start}
+.supermercado-top-right{min-width:0;padding-top:clamp(6px,1vw,16px)}
+.supermercado-bottom{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(18px,2.2vw,34px);grid-column:1/-1}
+.supermercado-bottom .wide{align-self:start}
+@media(max-width:650px){.live-photos,.live-videos,.serie-grid,.supermercado-bottom{grid-template-columns:1fr;gap:12px}.live-section,.serie,.supermercado{margin-top:28px}.supermercado-layout{grid-template-columns:1fr;gap:14px}}
+@media(max-width:380px){.live-photos,.live-videos,.serie-grid{grid-template-columns:1fr}}
+.escolar{margin-top:var(--section-gap);display:grid;gap:var(--text-gap)}
+.contacto{min-height:clamp(280px,65vh,620px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:6px;font-size:clamp(15px,1.25vw,20px);line-height:1.4}
+.contacto a{color:var(--blue);text-decoration:none}.contacto a:hover,.contacto a:focus-visible{text-decoration:underline}
+</style></head><body><main><header><h1>TOMÁS QUICAÑO</h1><p>Fotógrafo y <strong>realizador audiovisual</strong></p></header><section aria-label="Fotografías de portada" class="photos"><img alt="Sombrilla naranja frente al mar" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/Quica20/portfolio-web/main/assets/playa.webp'" src="assets/playa.webp"/><img alt="Personas caminando junto a la playa" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/Quica20/portfolio-web/main/assets/verano.webp'" src="assets/verano.webp"/></section><section aria-labelledby="fashion-title" class="editorial"><div class="editorial-left"><figure class="left"><img alt="Retrato editorial cenital en estudio" height="1365" src="assets/1-DSC_8082.webp" width="2048"/></figure><div class="project-heading"><h2 id="fashion-title">EDITORIAL <strong>DE MODA</strong></h2><p class="credits"><strong>Modelo:</strong> Valentina Gonzales<br/><strong>Estilismo y maquillaje:</strong> Guada Soligo</p></div></div><figure class="right"><img alt="Retrato editorial de perfil con maquillaje verde" height="2048" src="assets/2-DSC_7929.webp" width="1365"/></figure></section><section class="live-section" aria-labelledby="live-title"><div class="project-heading"><h2 id="live-title">MÚSICA <strong>EN VIVO</strong></h2><p class="credits">Presentación de EP / Fotografía de conciertos y registro audiovisual</p></div><div class="live-photos"><figure><img alt="Guitarrista bajo luces violetas en concierto" height="1080" loading="lazy" src="assets/concert-guitar.webp" width="1920"/></figure><figure class="right"><img alt="Dos músicos cantando y tocando en el escenario" height="1080" loading="lazy" src="assets/concert-stage.webp" width="1920"/></figure></div><div class="live-videos"><figure><video aria-label="Fragmento de guitarra en vivo" autoplay="" height="1080" loop="" muted="" playsinline="" preload="auto" width="1920"><source src="assets/guitarra.mp4" type="video/mp4"/></video></figure><figure class="right"><video aria-label="Fragmento de solo en vivo" autoplay="" height="1080" loop="" muted="" playsinline="" preload="auto" width="1920"><source src="assets/solo.mp4" type="video/mp4"/></video></figure></div></section><section class="polas" aria-labelledby="polas-title">
+<div class="polas-left"><h2 id="polas-title">RETRATOS <strong>PARA CASTING</strong></h2><div class="polas-pair actor"><img src="assets/actor-frente.webp" alt="Retrato de actor, expresión neutra" width="928" height="1649" loading="lazy"><img src="assets/actor-sonrisa.webp" alt="Retrato de actor sonriendo" width="928" height="1649" loading="lazy"></div></div>
+<div class="polas-pair actriz"><img src="assets/actriz-frente.webp" alt="Retrato frontal de actriz" width="992" height="1488" loading="lazy"><img src="assets/actriz-perfil.webp" alt="Retrato de tres cuartos de actriz" width="992" height="1488" loading="lazy"></div></section><section class="serie" aria-labelledby="serie-title">
+<div class="project-heading"><h2 id="serie-title">DIRECTOR DE FOTOGRAFÍA <strong>— SERIE</strong></h2><p class="credits">Dirección de fotografía de una producción de ficción. Una selección de fragmentos del teaser de la serie que exploran la iluminación, la composición y la atmósfera visual.</p></div>
+<div class="serie-grid">
+<figure><video aria-label="Fragmento en el bar" autoplay loop muted playsinline preload="metadata" width="1920" height="1080"><source src="assets/serie-bar.mp4" type="video/mp4"></video></figure>
+<figure><video aria-label="Fragmento de la protagonista" autoplay loop muted playsinline preload="metadata" width="1920" height="1080"><source src="assets/serie-protagonista.mp4" type="video/mp4"></video></figure>
+<figure><video aria-label="Primer plano de la protagonista" autoplay loop muted playsinline preload="metadata" width="1920" height="1080"><source src="assets/serie-primerPlanoProta.mp4" type="video/mp4"></video></figure>
+<figure><video aria-label="Fragmento de salida" autoplay loop muted playsinline preload="metadata" width="1920" height="1080"><source src="assets/serie-salida.mp4" type="video/mp4"></video></figure>
+</div></section><section class="supermercado" aria-labelledby="supermercado-title">
+<div class="supermercado-layout">
+<figure><img alt="Modelo en un pasillo de supermercado" height="1365" loading="lazy" src="assets/supermercado-frente.webp" width="2048"/></figure>
+<div class="supermercado-top-right"><h2 id="supermercado-title">SESIÓN <strong>FOTOGRÁFICA</strong></h2><p class="credits">Producción fotográfica en locación que explora el contraste entre el retrato, el color y los espacios cotidianos.<br/><strong>Modelo:</strong> Sofía Núñez</p></div>
+<div class="supermercado-bottom">
+<figure><img alt="Modelo en pose en cuclillas junto a una heladera exhibidora" height="1365" loading="lazy" src="assets/supermercado-cuclillas.webp" width="2048"/></figure>
+<figure class="wide"><img alt="Modelo posando en el centro de un pasillo de supermercado" height="1365" loading="lazy" src="assets/supermercado-pasillo.webp" width="2048"/></figure>
+</div>
+</div>
+</section><section class="escolar" aria-labelledby="escolar-title"><div class="project-heading"><h2 id="escolar-title">COBERTURA <strong>DE EVENTOS</strong></h2><p class="credits">Registro audiovisual de un acto escolar de nivel inicial. Fragmentos de la jornada.</p></div><div class="live-videos"><figure><video aria-label="Fragmento del inicio del acto escolar" autoplay loop muted playsinline preload="metadata" width="1920" height="1080"><source src="assets/escolar-inicio.mp4" type="video/mp4"></video></figure><figure><video aria-label="Fragmento del acto escolar" autoplay loop muted playsinline preload="metadata" width="1920" height="1080"><source src="assets/escolar-zoomin.mp4" type="video/mp4"></video></figure></div></section><footer class="contacto" aria-label="Contacto"><a href="mailto:tomquica@gmail.com">tomquica@gmail.com</a><a href="tel:+541156374139">1156374139</a></footer></main></body></html>
